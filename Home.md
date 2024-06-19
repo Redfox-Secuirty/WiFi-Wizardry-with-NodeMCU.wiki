@@ -41,7 +41,7 @@ Let's break down what each part of the code does:
 
 > * **Library Inclusions:** We include the necessary libraries for WiFi connectivity and web server functionality.
 
-**> * WiFi Configuration:** You need to specify the SSID and password of your WiFi network. The NodeMCU board is configured to act as an access point (AP) using the WiFi.softAP() function.
+> * **WiFi Configuration:** You need to specify the SSID and password of your WiFi network. The NodeMCU board is configured to act as an access point (AP) using the WiFi.softAP() function.
 
 > * **Server Initialization:** We create an instance of the ESP8266WebServer class on port 
 
